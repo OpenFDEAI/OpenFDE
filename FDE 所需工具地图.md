@@ -184,7 +184,7 @@
 | 向量库 | ⭐ pgvector(22k·✅,复用客户PG) · Qdrant(33k·✅) · Milvus(45k·✅) |
 | 浏览器/computer-use | ⭐ browser-use(102k·✅,操作无API老系统) · ⚠️ Skyvern(22k·AGPL) |
 | 评估 / 工程化标准 | ⭐ promptfoo(23k·✅,CLI+红队) · DeepEval(17k·✅) · Ragas(15k·✅) |
-| 可观测 / 护栏 | ⭐ Langfuse(30k·✅) · Opik(20k·✅) · Presidio(10k·✅,PII脱敏) |
+| 可观测 / 护栏 | ⭐ Langfuse(30k·✅) · Opik(20k·✅) · Presidio(10k·✅,PII脱敏) · sofagent(⭐52·✅MIT,提交时审计:28规则扫git diff+HMAC防篡改审计史) |
 
 ### ③b 生产级过程
 **团队分工**：Solution Architect / Tech Deployment Lead **own**。**人**：生产架构、容量规划、安全、上线决策。**Agent**：ops agent 生成 IaC、写压测脚本、配监控、自动化部署。
